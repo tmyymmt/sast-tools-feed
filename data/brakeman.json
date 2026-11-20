@@ -2,6 +2,16 @@
   {
     "tool_id": "brakeman",
     "tool_name": "Brakeman",
+    "version": "v8.1.1",
+    "published_at": "2026-11-20T18:54:29Z",
+    "url": "https://github.com/presidentbeef/brakeman/releases/tag/v8.1.1",
+    "summary": "v8.1.1 - Ruby2Shell",
+    "body": "* Walk each directory once when globbing files by extension by (@czj)\r\n* Avoid `Unscoped Find` warning when all `belongs_to` are optional (@artinboghosian)\r\n* Fix dead link to the \"Most Dangerous Code\" paper (@farisbasha)\r\n* Add Ruby2shell CVE check",
+    "category": "other"
+  },
+  {
+    "tool_id": "brakeman",
+    "tool_name": "Brakeman",
     "version": "v8.1.0",
     "published_at": "2026-09-30T23:29:14Z",
     "url": "https://github.com/presidentbeef/brakeman/releases/tag/v8.1.0",
