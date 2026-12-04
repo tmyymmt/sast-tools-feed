@@ -2,6 +2,16 @@
   {
     "tool_id": "sonarqube",
     "tool_name": "SonarQube",
+    "version": "26.12.0.136340",
+    "published_at": "2026-12-03T12:10:48Z",
+    "url": "https://github.com/SonarSource/sonarqube/releases/tag/26.12.0.136340",
+    "summary": "26.12.0.136340",
+    "body": "_Release notes are being prepared and will be published here shortly._",
+    "category": "feature"
+  },
+  {
+    "tool_id": "sonarqube",
+    "tool_name": "SonarQube",
     "version": "26.11.0.134175",
     "published_at": "2026-11-04T15:13:10Z",
     "url": "https://github.com/SonarSource/sonarqube/releases/tag/26.11.0.134175",
